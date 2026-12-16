@@ -1,2 +1,4 @@
-# EVM-architecture
-A dedicated exploration of Ethereum Virtual Machine (EVM) architecture and internal mechanics, focused on execution behavior beneath high-level abstractions. Built as a portfolio, it intentionally avoids unrealistic solo projects to demonstrate a clear, foundational understanding of how the EVM actually works.
+
+EVM Internals & Architectural Foundations
+
+An engineering-focused repository dedicated to exploring the core architecture and execution semantics of the Ethereum Virtual Machine. By stepping away from full-scale application logic, this work isolates fundamental EVM mechanisms to demonstrate a clear, foundational mastery of how smart contracts actually execute, manage state, and enforce invariants at the virtual machine level.
